@@ -3,7 +3,7 @@ print("Hello World!")
 
 print("Hello\nJoseph\nGloria")
 
-#Next to
+#Next to python variable fuction
 name = input("What is your name?")
 print("Hello" + " " + name)
 
@@ -12,3 +12,7 @@ print(name)
 
 name = input("What is your name?")
 print(len(name))
+
+username = input("What is your name?")
+length = len(username)
+print(length)
